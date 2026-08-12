@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabrina Galaxy — Sabrina Mansouri, AI & Automation</title>
+<meta name="description" content="Portfolio de Sabrina Mansouri, étudiante en Master 1 Machine Learning à l'Université de Lille. Agents LLM, RAG, automatisation et machine learning.">
+
+<!-- Aperçu lors du partage du lien (LinkedIn, WhatsApp, Discord...) -->
+<meta property="og:title" content="Sabrina Galaxy — Sabrina Mansouri">
+<meta property="og:description" content="Agents LLM, RAG et automatisation. Étudiante en Master Machine Learning à Lille, en recherche d'alternance.">
+<meta property="og:url" content="https://sabrinamansouri.github.io/portfolio/">
+<meta property="og:image" content="https://sabrinamansouri.github.io/portfolio/assets/preview.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/globe.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><span class="star-ico">✦</span>SABRINA GALAXY</a>
+    <div class="nav-links">
+      <a href="#trajectoire">Trajectoire</a>
+      <a href="#projets">Système stellaire</a>
+      <a href="#competences">Constellations</a>
+      <a href="#contact">Signal</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ==================== HERO ==================== -->
+ <header class="hero" id="top">
+  <!--<div class="wrap">
+
+    AVATAR
+         Pour remplacer le monogramme par ton dessin :
+         1. Mets ton image dans le dossier assets/ (ex : assets/avatar.png)
+         2. Remplace tout le bloc <div class="avatar">...</div> ci-dessous par :
+            <img class="avatar" src="assets/avatar.png" alt="Avatar de Sabrina Mansouri">
+   
+    <div class="avatar"><span>SM</span></div>
+ -->
+    <div class="eyebrow">EN ORBITE VERS UNE ALTERNANCE · AI &amp; AUTOMATION</div>
+    <h1 class="title">SABRINA<br>GALAXY</h1>
+    <p class="hero-sub">
+      Sabrina Mansouri — Future étudiante en Master 1 Intelligence Artificielle à l'Université de Lille.
+      Bienvenue dans mon système : chaque planète est un projet, chaque constellation une compétence.
+      Ici je construis des agents LLM et des automatisations qui servent vraiment à quelque chose.
+    </p>
+
+    <div class="orbit-map" aria-hidden="true">
+      <div class="orbit-ring r1"></div>
+      <div class="orbit-ring r2"></div>
+      <div class="orbit-ring r3"></div>
+      <div class="orbit-ring r4"></div>
+      <div class="sun">SM</div>
+
+      <div class="orbiter o2">
+        <a class="planet-nav" href="#trajectoire" style="color:var(--cyan)">
+          <span class="core" style="background:radial-gradient(circle at 35% 30%,#bfe8ff,var(--cyan) 60%,#0f4a63);"></span>
+          <span class="label">Trajectoire</span>
+        </a>
+      </div>
+      <div class="orbiter o3">
+        <a class="planet-nav" href="#projets" style="color:var(--violet)">
+          <span class="core" style="background:radial-gradient(circle at 35% 30%,#d7c9ff,var(--violet) 60%,#3a2670);"></span>
+          <span class="label">Projets</span>
+        </a>
+      </div>
+      <div class="orbiter o4">
+        <a class="planet-nav" href="#competences" style="color:var(--amber)">
+          <span class="core" style="background:radial-gradient(circle at 35% 30%,#ffe2c2,var(--amber) 60%,#7a4408);"></span>
+          <span class="label">Constellations</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- ==================== TRAJECTOIRE ==================== -->
+<section id="trajectoire">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">TRAJECTOIRE</span>
+      <h2>Mon parcours</h2>
+      <p class="section-sub">Trois étapes, deux pays, une direction : de Bouira à Lille.</p>
+    </div>
+
+    <!-- LE GLOBE : Bouira → Amiens → Lille, dessiné dans js/globe.js.
+         Les coordonnées des villes se modifient en haut de ce fichier. -->
+    <div class="globe-wrap reveal">
+      <canvas id="globe" role="img"
+              aria-label="Globe terrestre montrant le trajet de Bouira en Algérie vers Amiens puis Lille en France"></canvas>
+      <p class="globe-caption">La seule planète que je n'ai pas construite.</p>
+    </div>
+
+    <!-- MODIFIE ICI si tu veux ajuster le récit -->
+    <div class="story reveal">
+      <p>
+        Mon parcours a commencé à <strong>Bouira, en Algérie</strong>, où j'ai obtenu ma Licence en
+        Systèmes Informatiques avant d'entamer un Master en Génie des Systèmes Informatiques.
+        J'ai ensuite fait le choix de poursuivre mes études en <strong>France</strong> : une Licence 3
+        Informatique à <strong>Amiens</strong>, puis un Master 1 Machine Learning à l'Université de <strong>Lille</strong>.
+      </p>
+      <p>
+        C'est en construisant un assistant technique basé sur les <strong>LLM et le RAG</strong> que j'ai
+        trouvé ce qui m'anime vraiment : faire des systèmes qui servent à quelque chose, qu'on peut
+        utiliser, pas seulement des notebooks qu'on referme. Depuis, je consacre mon temps aux agents,
+        à l'automatisation et au RAG — c'est là que j'apprends le plus vite, et que je m'amuse le plus.
+      </p>
+      <!-- OPTION : si tu tiens à évoquer ton année supplémentaire, une formulation possible :
+           "Je consacre une année supplémentaire à consolider ce Master et à construire des projets
+           concrets, parce que je préfère bâtir des bases solides plutôt qu'avancer à moitié."
+           Mon conseil : garde ça pour l'entretien oral, pas pour le site. -->
+    </div>
+
+    <div class="route">
+
+      <div class="step reveal">
+        <div class="marker"><span class="marker-num">01</span></div>
+        <div class="step-year">2020 → 2024</div>
+        <div class="step-city">Bouira, Algérie</div>
+        <p class="step-desc">
+          Licence en Systèmes Informatiques, puis Master 1 Génie des Systèmes Informatiques.
+          Université Akli Mohand Oulhadj.
+        </p>
+      </div>
+
+      <div class="step reveal">
+        <div class="marker"><span class="marker-num">02</span></div>
+        <div class="step-year">2024 → 2025</div>
+        <div class="step-city">Amiens, France</div>
+        <p class="step-desc">
+          Licence 3 Informatique, Université Picardie Jules Verne.
+          Stage au laboratoire MIS : apprentissage fédéré décentralisé sur données patients.
+        </p>
+      </div>
+
+      <div class="step current reveal">
+        <div class="marker"><span class="ping"></span><span class="marker-num">03</span></div>
+        <div class="step-year">Depuis 2025</div>
+        <div class="step-city">Lille, France</div>
+        <span class="here">position actuelle</span>
+        <p class="step-desc">
+          Master 1 Informatique, parcours Machine Learning, Université de Lille.
+          C'est ici que je bascule vers les LLM, les agents et l'automatisation.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="mini-cards">
+      <div class="mini-card reveal">
+        <h3>LANGUES</h3>
+        <div class="chips">
+          <span>Kabyle — maternelle</span>
+          <span>Arabe — bilingue</span>
+          <span>Français — bilingue</span>
+          <span>Anglais — courant</span>
+        </div>
+      </div>
+      <div class="mini-card reveal">
+        <h3>FACE CACHÉE DE LA PLANÈTE</h3>
+        <div class="chips"><span>Dessin &amp; peinture</span><span>Décoration</span><span>Lecture</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==================== PROJETS ==================== -->
+<section id="projets">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">SYSTÈME STELLAIRE</span>
+      <h2>Les planètes que j'ai construites</h2>
+      <p class="section-sub">Une planète = un projet. Trois façons différentes de faire parler la donnée.</p>
+    </div>
+
+    <div class="planets-row">
+
+      <!-- MODIFIE ICI : remplace les href="#" par tes vrais liens GitHub / démo.
+           Pour AJOUTER un projet : copie un bloc <article>...</article> entier
+           et colle-le ici. La couleur de la planète est automatique. -->
+      <article class="planet-card reveal">
+        <div class="planet-visual"></div>
+        <div class="planet-meta">2026 · Université de Lille</div>
+        <h3 class="planet-title">Assistant technique LLM &amp; RAG</h3>
+        <p class="planet-desc">
+          Un agent qui lit des documentations techniques en PDF et répond aux questions
+          d'automatisme industriel. Workflow n8n, base vectorielle PostgreSQL / PGVector,
+          et un LLM pour la génération des réponses.
+        </p>
+        <div class="tags">
+          <span class="tag">n8n</span><span class="tag">RAG</span><span class="tag">Agents IA</span>
+          <span class="tag">Mistral</span><span class="tag">PGVector</span><span class="tag">Gemini</span>
+          <span class="tag">Docker</span>
+        </div>
+        <div class="planet-links">
+          <a href="https://github.com/SabrinaMANSOURI/rag-assistant-n8n" target="_blank" rel="noopener">Code →</a>
+        </div>
+      </article>
+
+      <article class="planet-card reveal">
+        <div class="planet-visual"></div>
+        <div class="planet-meta">2025 · Université de Lille</div>
+        <h3 class="planet-title">SentimTweet — analyse de sentiments</h3>
+        <p class="planet-desc">
+          Pipeline complet d'analyse de sentiments sur des tweets : nettoyage et prétraitement
+          du dataset, puis comparaison de plusieurs approches de machine learning
+          classique (KNN, clustering, classification bayésienne).
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span>
+          <span class="tag">KNN</span><span class="tag">Bayes</span>
+        </div>
+        <div class="planet-links">
+          <a href="https://github.com/SabrinaMANSOURI/sentiment-analysis-tweets" target="_blank" rel="noopener">Code →</a>
+        </div>
+      </article>
+
+      <article class="planet-card reveal">
+        <div class="planet-visual"></div>
+        <div class="planet-meta">2025 · Université Picardie Jules Verne</div>
+        <h3 class="planet-title">Snake Game — Dijkstra vs réseaux de neurones</h3>
+        <p class="planet-desc">
+          Deux façons de faire jouer une machine au Snake, mises face à face : un algorithme
+          de plus court chemin (Dijkstra) contre un réseau de neurones entraîné à jouer.
+          Comparaison des stratégies, des performances et des limites de chaque approche.
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">TensorFlow</span>
+          <span class="tag">Dijkstra</span><span class="tag">Réseaux de neurones</span>
+        </div>
+        <div class="planet-links">
+          <a href="https://github.com/SabrinaMANSOURI/snakegame-ai-sae4" target="_blank" rel="noopener">Code →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==================== CONSTELLATIONS ==================== -->
+<section id="competences">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">CONSTELLATIONS</span>
+      <h2>Ma carte du ciel</h2>
+      <p class="section-sub">Chaque domaine forme sa constellation. Survole une étoile pour la voir briller.</p>
+    </div>
+
+    <div class="const-grid">
+
+      <div class="const-card reveal">
+        <h3 class="const-title" style="color:var(--violet)">IA GÉNÉRATIVE &amp; AGENTS</h3>
+        <svg viewBox="0 0 340 200" class="constellation" role="img" aria-label="Compétences en IA générative">
+          <polyline class="const-line" points="55,80 140,50 230,70 300,120 190,140 95,155 55,80"/>
+          <g class="const-group"><circle class="const-dot" cx="55" cy="80" r="4"/><text class="const-label" x="55" y="64" text-anchor="middle">LLMs</text></g>
+          <g class="const-group"><circle class="const-dot" cx="140" cy="50" r="4"/><text class="const-label" x="140" y="34" text-anchor="middle">RAG</text></g>
+          <g class="const-group"><circle class="const-dot" cx="230" cy="70" r="4"/><text class="const-label" x="230" y="54" text-anchor="middle">Agents IA</text></g>
+          <g class="const-group"><circle class="const-dot" cx="300" cy="120" r="4"/><text class="const-label" x="300" y="104" text-anchor="middle">n8n</text></g>
+          <g class="const-group"><circle class="const-dot" cx="190" cy="140" r="4"/><text class="const-label" x="190" y="162" text-anchor="middle">Mistral AI</text></g>
+          <g class="const-group"><circle class="const-dot" cx="95" cy="155" r="4"/><text class="const-label" x="95" y="177" text-anchor="middle">Gemini API</text></g>
+        </svg>
+      </div>
+
+      <div class="const-card reveal">
+        <h3 class="const-title" style="color:var(--cyan)">MACHINE &amp; DEEP LEARNING</h3>
+        <svg viewBox="0 0 340 200" class="constellation" role="img" aria-label="Compétences en machine learning">
+          <polyline class="const-line" points="60,70 150,45 240,80 300,135"/>
+          <polyline class="const-line" points="60,70 110,150 205,140 240,80"/>
+          <polyline class="const-line" points="110,150 150,105 240,80"/>
+          <g class="const-group"><circle class="const-dot" cx="60" cy="70" r="4"/><text class="const-label" x="60" y="54" text-anchor="middle">Scikit-learn</text></g>
+          <g class="const-group"><circle class="const-dot" cx="150" cy="45" r="4"/><text class="const-label" x="150" y="29" text-anchor="middle">SVM</text></g>
+          <g class="const-group"><circle class="const-dot" cx="240" cy="80" r="4"/><text class="const-label" x="240" y="64" text-anchor="middle">KNN</text></g>
+          <g class="const-group"><circle class="const-dot" cx="300" cy="135" r="4"/><text class="const-label" x="300" y="157" text-anchor="middle">Flower</text></g>
+          <g class="const-group"><circle class="const-dot" cx="150" cy="105" r="4"/><text class="const-label" x="150" y="89" text-anchor="middle">TensorFlow</text></g>
+          <g class="const-group"><circle class="const-dot" cx="205" cy="140" r="4"/><text class="const-label" x="205" y="162" text-anchor="middle">CNN / RNN</text></g>
+          <g class="const-group"><circle class="const-dot" cx="110" cy="150" r="4"/><text class="const-label" x="110" y="172" text-anchor="middle">PyTorch</text></g>
+        </svg>
+      </div>
+
+      <div class="const-card reveal">
+        <h3 class="const-title" style="color:var(--amber)">DONNÉES &amp; BASES</h3>
+        <svg viewBox="0 0 340 200" class="constellation" role="img" aria-label="Compétences en données">
+          <polyline class="const-line" points="60,60 150,90 245,55 280,115 185,150 85,140 60,60"/>
+          <g class="const-group"><circle class="const-dot" cx="60" cy="60" r="4"/><text class="const-label" x="60" y="44" text-anchor="middle">Pandas</text></g>
+          <g class="const-group"><circle class="const-dot" cx="150" cy="90" r="4"/><text class="const-label" x="150" y="74" text-anchor="middle">NumPy</text></g>
+          <g class="const-group"><circle class="const-dot" cx="245" cy="55" r="4"/><text class="const-label" x="245" y="39" text-anchor="middle">SQL</text></g>
+          <g class="const-group"><circle class="const-dot" cx="280" cy="115" r="4"/><text class="const-label" x="280" y="99" text-anchor="middle">PostgreSQL</text></g>
+          <g class="const-group"><circle class="const-dot" cx="185" cy="150" r="4"/><text class="const-label" x="185" y="172" text-anchor="middle">Matplotlib</text></g>
+          <g class="const-group"><circle class="const-dot" cx="85" cy="140" r="4"/><text class="const-label" x="85" y="162" text-anchor="middle">PGVector</text></g>
+        </svg>
+      </div>
+
+      <div class="const-card reveal">
+        <h3 class="const-title" style="color:var(--pink)">WEB &amp; MOBILE</h3>
+        <svg viewBox="0 0 340 200" class="constellation" role="img" aria-label="Compétences en développement web">
+          <polyline class="const-line" points="70,65 170,45 265,85 200,145 95,140 70,65"/>
+          <g class="const-group"><circle class="const-dot" cx="70" cy="65" r="4"/><text class="const-label" x="70" y="49" text-anchor="middle">HTML / CSS</text></g>
+          <g class="const-group"><circle class="const-dot" cx="170" cy="45" r="4"/><text class="const-label" x="170" y="29" text-anchor="middle">Bootstrap</text></g>
+          <g class="const-group"><circle class="const-dot" cx="265" cy="85" r="4"/><text class="const-label" x="265" y="69" text-anchor="middle">JavaScript</text></g>
+          <g class="const-group"><circle class="const-dot" cx="200" cy="145" r="4"/><text class="const-label" x="200" y="167" text-anchor="middle">Symfony</text></g>
+          <g class="const-group"><circle class="const-dot" cx="95" cy="140" r="4"/><text class="const-label" x="95" y="162" text-anchor="middle">PHP</text></g>
+        </svg>
+      </div>
+
+      <div class="const-card reveal">
+        <h3 class="const-title" style="color:var(--cyan)">LANGAGES</h3>
+        <svg viewBox="0 0 340 200" class="constellation" role="img" aria-label="Langages de programmation">
+          <polyline class="const-line" points="60,75 155,50 250,80 200,140 60,75"/>
+          <g class="const-group"><circle class="const-dot" cx="60" cy="75" r="4"/><text class="const-label" x="60" y="59" text-anchor="middle">C / C++</text></g>
+          <g class="const-group"><circle class="const-dot" cx="155" cy="50" r="4"/><text class="const-label" x="155" y="34" text-anchor="middle">Python</text></g>
+          <g class="const-group"><circle class="const-dot" cx="250" cy="80" r="4"/><text class="const-label" x="250" y="64" text-anchor="middle">Java</text></g>
+          <g class="const-group"><circle class="const-dot" cx="200" cy="140" r="4"/><text class="const-label" x="200" y="162" text-anchor="middle">Prolog</text></g>
+        </svg>
+      </div>
+
+      <div class="const-card reveal">
+        <h3 class="const-title" style="color:var(--amber)">OUTILS</h3>
+        <svg viewBox="0 0 340 200" class="constellation" role="img" aria-label="Outils de développement">
+          <polyline class="const-line" points="65,60 165,95 260,55 265,140 145,150 60,145 65,60"/>
+          <g class="const-group"><circle class="const-dot" cx="60" cy="145" r="4"/><text class="const-label" x="60" y="167" text-anchor="middle">Shell Linux</text></g>
+          <g class="const-group"><circle class="const-dot" cx="65" cy="60" r="4"/><text class="const-label" x="65" y="44" text-anchor="middle">Git / GitHub</text></g>
+          <g class="const-group"><circle class="const-dot" cx="165" cy="95" r="4"/><text class="const-label" x="165" y="79" text-anchor="middle">Jupyter</text></g>
+          <g class="const-group"><circle class="const-dot" cx="260" cy="55" r="4"/><text class="const-label" x="260" y="39" text-anchor="middle">VS Code</text></g>
+          <g class="const-group"><circle class="const-dot" cx="265" cy="140" r="4"/><text class="const-label" x="265" y="162" text-anchor="middle">LaTeX</text></g>
+          <g class="const-group"><circle class="const-dot" cx="145" cy="150" r="4"/><text class="const-label" x="145" y="172" text-anchor="middle">Docker</text></g>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==================== CONTACT ==================== -->
+<!-- MODIFIE ICI : mets tes vrais liens GitHub et LinkedIn -->
+<footer id="contact">
+  <div class="wrap">
+    <span class="section-num">ENVOYER UN SIGNAL</span>
+    <h2>On explore ensemble ?</h2>
+    <p class="footer-line">
+      Je recherche une <strong>alternance en AI Engineering / GenAI / Automatisation</strong>.
+      Écris-moi, je réponds vite.
+    </p>
+    <a href="mailto:sabrinamansouri2299@gmail.com" class="signal-btn">📡 Envoyer un signal</a>
+
+    <div class="footer-links">
+<a href="https://github.com/SabrinaMANSOURI" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/sabrina-mansouri-7075242a2" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="assets/CV_Sabrina_MANSOURI.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+    </div>
+
+    <div class="footer-bottom">© 2026 Sabrina Mansouri — exploration en cours.</div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/globe.js"></script>
+</body>
+</html>

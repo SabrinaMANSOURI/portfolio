@@ -1,0 +1,6 @@
+README.md
+README.txt
+.DS_Store
+*.log
+.vscode/
+.idea/
